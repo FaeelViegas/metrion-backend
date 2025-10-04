@@ -1,0 +1,11 @@
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\bin\Debug\net9.0\ProdM.Domain.deps.json
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\bin\Debug\net9.0\ProdM.Domain.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\bin\Debug\net9.0\ProdM.Domain.pdb
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ProdM.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ProdM.Domain.AssemblyInfoInputs.cache
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ProdM.Domain.AssemblyInfo.cs
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ProdM.Domain.csproj.CoreCompileInputs.cache
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ProdM.Domain.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\refint\ProdM.Domain.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ProdM.Domain.pdb
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Domain\obj\Debug\net9.0\ref\ProdM.Domain.dll

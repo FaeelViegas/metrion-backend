@@ -1,0 +1,17 @@
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\ProdM.Database.deps.json
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\ProdM.Database.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\ProdM.Database.pdb
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\ProdM.Domain.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\bin\Release\net9.0\ProdM.Domain.pdb
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.csproj.AssemblyReference.cache
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.AssemblyInfoInputs.cache
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.AssemblyInfo.cs
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.csproj.CoreCompileInputs.cache
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Da.58477F1D.Up2Date
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\refint\ProdM.Database.dll
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ProdM.Database.pdb
+C:\Users\rafae\RiderProjects\Metrion\ProdM.Database\obj\Release\net9.0\ref\ProdM.Database.dll

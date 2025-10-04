@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "MM70THJPkJL9xlVxNB+HZkXDNv9POfgsvkpAtRgmC2Q=",
+  "Source": "ProdM.Api",
+  "BasePath": "_content/ProdM.Api",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
